@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy New Year Riya</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at bottom, #1b2735, #090a0f);
+      height: 100vh;
+      color: white;
+    }
+
+    /* Center Card */
+    .card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255,255,255,0.15);
+      padding: 30px 20px;
+      border-radius: 18px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      animation: zoomIn 1.2s ease;
+      max-width: 90%;
+    }
+
+    h1 {
+      color: #ffcccb;
+      font-size: 1.7rem;
+      animation: slideDown 1s ease;
+    }
+
+    h2 {
+      color: #ff6f61;
+      font-size: 2.3rem;
+      margin: 10px 0;
+      animation: glow 2s infinite alternate;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    /* Fireworks */
+    .firework {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: transparent;
+      border-radius: 50%;
+      animation: explode 1.5s ease-out infinite;
+    }
+
+    @keyframes explode {
+      0% {
+        box-shadow: none;
+        opacity: 1;
+      }
+      100% {
+        box-shadow:
+          0 -80px red,
+          56px -56px yellow,
+          80px 0 cyan,
+          56px 56px lime,
+          0 80px pink,
+          -56px 56px orange,
+          -80px 0 violet,
+          -56px -56px white;
+        opacity: 0;
+      }
+    }
+
+    /* Flowers falling */
+    .flower {
+      position: absolute;
+      top: -10%;
+      font-size: 22px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Animations */
+    @keyframes zoomIn {
+      from { transform: translate(-50%, -50%) scale(0.6); opacity: 0; }
+      to { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff6f61; }
+      to { text-shadow: 0 0 25px #ffcccb; }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+      h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Fireworks -->
+  <div class="firework" style="top:20%; left:30%; animation-delay:0s;"></div>
+  <div class="firework" style="top:25%; left:70%; animation-delay:0.5s;"></div>
+  <div class="firework" style="top:15%; left:50%; animation-delay:1s;"></div>
+
+  <!-- Flowers -->
+  <div class="flower" style="left:10%; animation-duration:6s;">🌸</div>
+  <div class="flower" style="left:30%; animation-duration:8s;">🌺</div>
+  <div class="flower" style="left:50%; animation-duration:7s;">🌼</div>
+  <div class="flower" style="left:70%; animation-duration:9s;">🌸</div>
+  <div class="flower" style="left:90%; animation-duration:6.5s;">🌺</div>
+
+  <!-- Card -->
+  <div class="card">
+    <h1>🎉 HAPPY NEW YEAR</h1>
+    <h2>TO YOU RIYA!</h2>
+    <p>Thanks for being part of my 2025,<br>now let’s make 2026 even better!</p>
+  </div>
+
+</body>
+</html>
